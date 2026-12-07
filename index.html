@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinnacles Event Management — New Way Of Event Experiences</title>
+    <link rel="icon" type="image/png" href="images/logo-emblem.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section id="top" class="hero">
+      <!-- Full-bleed background photography & atmospheric washes -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 767px)" srcset="images/hero-mobile.jpg" />
+          <img
+            src="images/hero-venue.jpg"
+            alt="Luxury outdoor wedding mandap and banquet setup at sunset"
+            class="hero-bg-img"
+          />
+        </picture>
+        <div class="hero-wash-top-left"></div>
+        <div class="hero-vignette-bottom"></div>
+      </div>
+
+      <!-- Top Floating Pill Navigation -->
+      <header class="navbar-wrap">
+        <nav class="navbar-pill" aria-label="Primary Navigation">
+          <a href="#top" class="brand-lockup" data-nav-reset>
+            <img
+              src="images/logo.png"
+              alt="Pinnacles Event Management"
+              class="brand-logo-img"
+            />
+          </a>
+
+          <ul class="nav-links">
+            <li>
+              <button type="button" class="nav-item is-active" data-nav="Home">
+                Home
+              </button>
+            </li>
+            <li class="nav-dropdown-wrap">
+              <button
+                type="button"
+                class="nav-item"
+                data-nav="Services"
+                data-dropdown-toggle="services-menu"
+                aria-expanded="false"
+              >
+                <span>Services</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div id="services-menu" class="nav-dropdown" hidden>
+                <button type="button" class="dropdown-link" data-scroll-services>
+                  <strong>Explore All Services</strong>
+                  <span>Interactive architectural pavilion showcase</span>
+                </button>
+                <button type="button" class="dropdown-link" data-enquiry="Event Planning & Concept">
+                  <strong>Event Planning &amp; Concept</strong>
+                  <span>Bespoke themes, timelines &amp; budgeting</span>
+                </button>
+                <button type="button" class="dropdown-link" data-enquiry="Stage Decor & Production">
+                  <strong>Stage Decor &amp; Production</strong>
+                  <span>Floral mandaps, lighting &amp; AV setup</span>
+                </button>
+                <button type="button" class="dropdown-link" data-enquiry="Vendor & Hospitality">
+                  <strong>Vendor &amp; Hospitality</strong>
+                  <span>Curated catering, artists &amp; guest care</span>
+                </button>
+                <button type="button" class="dropdown-link" data-enquiry="On-site Execution">
+                  <strong>On-site Execution</strong>
+                  <span>Seamless day-of command &amp; coordination</span>
+                </button>
+              </div>
+            </li>
+            <li class="nav-dropdown-wrap">
+              <button
+                type="button"
+                class="nav-item"
+                data-nav="Events"
+                data-dropdown-toggle="events-menu"
+                aria-expanded="false"
+              >
+                <span>Events</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div id="events-menu" class="nav-dropdown" hidden>
+                <button type="button" class="dropdown-link" data-select-category="0">
+                  <strong>Luxury Weddings</strong>
+                  <span>Destination &amp; heritage Tamil Nadu weddings</span>
+                </button>
+                <button type="button" class="dropdown-link" data-select-category="1">
+                  <strong>Corporate Events</strong>
+                  <span>Conferences, launches &amp; annual awards</span>
+                </button>
+                <button type="button" class="dropdown-link" data-select-category="2">
+                  <strong>Social Events</strong>
+                  <span>Receptions, milestones &amp; live celebrations</span>
+                </button>
+              </div>
+            </li>
+            <li>
+              <button type="button" class="nav-item" data-nav="About Us">
+                About Us
+              </button>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <button
+              type="button"
+              class="cta-pill"
+              data-enquiry="General Event Enquiry"
+            >
+              <span>Contact Us</span>
+              <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+
+            <a
+              href="tel:+911234567890"
+              class="mobile-phone-btn"
+              aria-label="Call Pinnacles Event Management"
+              title="Call +91 12345 67890"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="mobile-menu-btn"
+              id="mobile-menu-toggle"
+              aria-label="Toggle Menu"
+              aria-expanded="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" x2="20" y1="7" y2="7" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="17" y2="17" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <div id="mobile-drawer" class="mobile-drawer" hidden>
+          <button type="button" class="mobile-nav-item is-active" data-nav="Home">Home</button>
+          <button type="button" class="mobile-nav-item" data-nav="Services">Services</button>
+          <button type="button" class="mobile-nav-item" data-nav="Events">Events</button>
+          <button type="button" class="mobile-nav-item" data-nav="About Us">About Us</button>
+          <button type="button" class="mobile-nav-item mobile-drawer-cta" data-enquiry="General Event Enquiry">Contact Us &rarr;</button>
+        </div>
+      </header>
+
+      <!-- Main Hero Stage -->
+      <div class="hero-stage">
+        <!-- Left Floating Vertical Dock -->
+        <aside class="side-dock" aria-label="Quick Navigation Dock">
+          <div class="dock-outer-pill">
+            <div class="dock-section-top">
+              <button type="button" class="dock-btn is-active" data-dock="home" title="Home" aria-label="Home">
+                <svg class="dock-home-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="dockHomeGrad" x1="4" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#B81265" />
+                      <stop offset="55%" stop-color="#8A0B52" />
+                      <stop offset="100%" stop-color="#520846" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M11.47 3.84a.75.75 0 0 1 1.06 0l8.69 8.69a.75.75 0 1 0 1.06-1.06l-8.689-8.69a2.25 2.25 0 0 0-3.182 0l-8.69 8.69a.75.75 0 0 0 1.061 1.06l8.69-8.69Z" />
+                  <path d="m12 5.432 8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 1.875 0 0 1-1.875-1.875v-6.198a2.29 2.29 0 0 0 .091-.086L12 5.43Z" />
+                </svg>
+              </button>
+              <button type="button" class="dock-btn" data-dock="search" data-toast="Explore Coimbatore & Tamil Nadu event themes below" title="Search Venues" aria-label="Search Venues">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+              </button>
+              <button type="button" class="dock-btn" data-save-btn title="Save Partner" aria-label="Save Partner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </button>
+              <button type="button" class="dock-btn" data-dock="calendar" data-enquiry="Check Event Date Availability" title="Schedule Date" aria-label="Schedule Date">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M16 2v4" />
+                  <path d="M8 2v4" />
+                  <path d="M3 10h18" />
+                  <path d="M8 14h.01" />
+                  <path d="M12 14h.01" />
+                  <path d="M16 14h.01" />
+                  <path d="M8 18h.01" />
+                  <path d="M12 18h.01" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="dock-pill">
+              <button type="button" class="dock-avatar-btn" data-toast="Dedicated Event Concierge available across Tamil Nadu" title="Event Concierge" aria-label="Event Concierge">
+                <img src="images/avatar.jpg" alt="Pinnacles Event Concierge" />
+              </button>
+              <button type="button" class="dock-btn" data-toast="2026 wedding & corporate booking slots are open!" title="Notifications" aria-label="Notifications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                  <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="dock-pill dock-pill-bottom">
+              <button type="button" class="dock-btn" data-dock="settings" data-toast="Custom packages tailored to your guest count" title="Preferences" aria-label="Preferences">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+              <button type="button" class="dock-btn" data-share-btn title="Share Pinnacles" aria-label="Share Pinnacles">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                  <polyline points="16 17 21 12 16 7" />
+                  <line x1="21" x2="9" y1="12" y2="12" />
+                </svg>
+              </button>
+              <div class="dock-plus-halo">
+                <button type="button" class="dock-plus-btn" data-enquiry="New Event Proposal" title="Create Event Brief" aria-label="Create Event Brief">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="M12 5v14" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Hero Content Column -->
+        <div class="hero-content">
+          <!-- Headline -->
+          <div class="hero-headline-wrap">
+            <h1 class="hero-headline">
+              <span class="headline-top">New Way Of</span>
+              <span class="headline-accent">Event Experiences</span>
+            </h1>
+            <p class="hero-mobile-subtitle">
+              Plan &bull; Design &bull; Execute<br />
+              Unforgettable Celebrations
+            </p>
+          </div>
+
+          <!-- Left Intro Copy -->
+          <div class="hero-copy-block">
+            <p class="hero-copy">
+              We plan, design, and execute memorable events with creativity,
+              precision, and flawless management — so you can celebrate what
+              matters most.
+            </p>
+            <span class="hero-copy-rule" aria-hidden="true"></span>
+          </div>
+
+          <!-- Mobile-Only Showcase Actions & Capabilities Strip (<= 767px) -->
+          <div class="hero-mobile-showcase">
+            <div class="hero-mobile-actions">
+              <button type="button" class="hero-mobile-primary" data-enquiry="General Event Enquiry">
+                <span>Plan Your Event</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+
+              <button type="button" class="hero-mobile-secondary" data-toast="Event highlight reel — explore our live celebrations below!" data-scroll-services>
+                <span class="hero-play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M9 7.2v9.6l8-4.8-8-4.8Z" />
+                  </svg>
+                </span>
+                <span>Watch Video</span>
+              </button>
+            </div>
+
+            <div class="hero-mobile-strip">
+              <button type="button" class="hero-strip-item" data-enquiry="Event Planning">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M16 2v4" />
+                  <path d="M8 2v4" />
+                  <path d="M3 10h18" />
+                  <path d="m9 16 2 2 4-4" />
+                </svg>
+                <span>Event <br />Planning</span>
+              </button>
+
+              <button type="button" class="hero-strip-item" data-scroll-services>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+                  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                </svg>
+                <span>Creative <br />Design</span>
+              </button>
+
+              <button type="button" class="hero-strip-item" data-enquiry="Seamless Execution">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="18" x="5" y="3" rx="2" />
+                  <path d="M9 7h6" />
+                  <path d="M9 11h6" />
+                  <path d="m9 15 2 2 4-4" />
+                </svg>
+                <span>Seamless <br />Execution</span>
+              </button>
+
+              <button type="button" class="hero-strip-item" data-enquiry="On-Ground Support">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                <span>On-Ground <br />Support</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bottom Bento Cards Row -->
+          <div class="hero-cards-row">
+            <!-- Bottom-Left Card: Plan Your Next Event -->
+            <section class="plan-card" aria-labelledby="plan-title">
+              <h2 id="plan-title" class="card-heading">Plan Your Next Event</h2>
+              <p class="plan-desc">
+                From intimate gatherings to grand celebrations, we turn your ideas
+                into unforgettable experiences.
+              </p>
+
+              <div class="category-row">
+                <div class="category-grid">
+                  <button
+                    type="button"
+                    class="category-tile is-selected"
+                    data-category-idx="0"
+                    data-category-name="Weddings"
+                    data-category-tagline="Royal mandaps, floral architecture & full hospitality."
+                  >
+                    <span class="category-thumb">
+                      <img src="images/weddings.jpg" alt="Weddings" />
+                    </span>
+                    <span class="category-label">Weddings</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="category-tile"
+                    data-category-idx="1"
+                    data-category-name="Corporate Events"
+                    data-category-tagline="Keynote stages, brand launches & executive galas."
+                  >
+                    <span class="category-thumb">
+                      <img src="images/corporate.jpg" alt="Corporate Events" />
+                    </span>
+                    <span class="category-label">Corporate Events</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="category-tile"
+                    data-category-idx="2"
+                    data-category-name="Social Events"
+                    data-category-tagline="Milestone celebrations, live concerts & gala nights."
+                  >
+                    <span class="category-thumb">
+                      <img src="images/social.jpg" alt="Social Events" />
+                    </span>
+                    <span class="category-label">Social Events</span>
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  id="cycle-category-btn"
+                  class="cycle-btn"
+                  title="Next event category"
+                  aria-label="Next event category"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+
+            <!-- Bottom-Right Cluster: Your Event Partner -->
+            <section class="partner-cluster" aria-labelledby="partner-title">
+              <div class="partner-card">
+                <button
+                  type="button"
+                  class="partner-corner-btn"
+                  data-enquiry="Partner Consultation"
+                  title="Book a consultation"
+                  aria-label="Book a consultation"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </button>
+
+                <h2 id="partner-title" class="card-heading pr-12">Your Event Partner</h2>
+
+                <div class="partner-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Coimbatore &amp; Across Tamil Nadu</span>
+                </div>
+
+                <p class="partner-desc">
+                  End-to-end event management — planning, design, production, and
+                  on-ground execution with a professional touch.
+                </p>
+
+                <div class="capabilities-grid">
+                  <div class="capability-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="18" x="3" y="4" rx="2" />
+                      <path d="M16 2v4" />
+                      <path d="M8 2v4" />
+                      <path d="M3 10h18" />
+                      <path d="m9 16 2 2 4-4" />
+                    </svg>
+                    <span>Event Planning</span>
+                  </div>
+
+                  <div class="capability-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 4h18" />
+                      <path d="M4 4v16" />
+                      <path d="M20 4v16" />
+                      <path d="M4 4c0 5 3 8 5 9-2 2-3 4-3 7" />
+                      <path d="M20 4c0 5-3 8-5 9 2 2 3 4 3 7" />
+                      <path d="M4 7c3.5 1.5 6 1.5 8 0 2 1.5 4.5 1.5 8 0" />
+                      <path d="M8 20h8" />
+                    </svg>
+                    <span>Event Production</span>
+                  </div>
+
+                  <div class="capability-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                    <span>Vendor Management</span>
+                  </div>
+
+                  <div class="capability-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <span>On-site Execution</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Monogram Circle + Save / Share / Enquire Pill -->
+              <div class="partner-bottom-row">
+                <div class="monogram-circle" aria-hidden="true">
+                  <svg viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 7H25.5C34.2 7 39.6 11.7 39.6 19.2C39.6 26.8 34 31.6 25 31.6H19.4V42.5C19.4 45.2 20.6 46.2 24.4 46.5L17.6 51.5L12.5 46.5C13.6 45.6 14 44.4 14 42.4V12.5C14 10.2 13 9.2 9.5 8.8V7H11ZM19.4 27.9H24.2C29.9 27.9 33.1 24.8 33.1 19.2C33.1 13.7 29.8 10.6 24.1 10.6H19.4V27.9Z"
+                      fill="#FFFFFF"
+                    />
+                  </svg>
+                </div>
+
+                <div class="partner-actions-pill">
+                  <button type="button" class="partner-action-btn" data-save-btn>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                    <span data-save-label>Save</span>
+                  </button>
+
+                  <button type="button" class="partner-action-btn" data-share-btn>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="18" cy="5" r="3" />
+                      <circle cx="6" cy="12" r="3" />
+                      <circle cx="18" cy="19" r="3" />
+                      <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+                      <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+                    </svg>
+                    <span>Share</span>
+                  </button>
+
+                  <button type="button" class="partner-action-btn" data-enquiry="Quick Event Enquiry">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                    <span>Enquire</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+      </section>
+
+      <!-- Second Section: About Pinnacles -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="about-ambient-bg" aria-hidden="true"></div>
+
+        <div class="about-shell">
+          <!-- Top 3D Curved Carousel Showcase -->
+          <div class="about-carousel-stage about-reveal">
+            <button
+              type="button"
+              id="about-prev-btn"
+              class="carousel-nav-btn is-prev"
+              aria-label="Previous event category"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+
+            <div class="about-carousel-viewport">
+              <div class="carousel-ring-platform" aria-hidden="true"></div>
+              <div class="carousel-track" id="about-carousel-track">
+                <button type="button" class="carousel-card" data-slide-idx="0" data-offset="-2">
+                  <img src="images/carousel-corporate.jpg" alt="Corporate Events conference and gala hall" />
+                  <span class="carousel-card-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="14" x="2" y="7" rx="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                    </svg>
+                    <span>Corporate Events</span>
+                  </span>
+                </button>
+
+                <button type="button" class="carousel-card" data-slide-idx="1" data-offset="-1">
+                  <img src="images/carousel-birthday.jpg" alt="Luxury Birthday Parties stage with balloons and cake" />
+                  <span class="carousel-card-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+                      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+                      <path d="M2 21h20" />
+                      <path d="M7 8v3" />
+                      <path d="M12 8v3" />
+                      <path d="M17 8v3" />
+                      <path d="M7 4h.01" />
+                      <path d="M12 4h.01" />
+                      <path d="M17 4h.01" />
+                    </svg>
+                    <span>Birthday Parties</span>
+                  </span>
+                </button>
+
+                <button type="button" class="carousel-card is-center" data-slide-idx="2" data-offset="0">
+                  <img src="images/carousel-weddings.jpg" alt="Grand luxury wedding floral mandap stage" />
+                  <span class="carousel-card-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="9.5" cy="14" r="5" />
+                      <circle cx="15" cy="14" r="5" />
+                      <path d="m13 6 2-3 2 3" />
+                    </svg>
+                    <span>Weddings</span>
+                  </span>
+                </button>
+
+                <button type="button" class="carousel-card" data-slide-idx="3" data-offset="1">
+                  <img src="images/carousel-private.jpg" alt="Private Celebrations outdoor candlelit dining" />
+                  <span class="carousel-card-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 22h8" />
+                      <path d="M7 10h10" />
+                      <path d="M12 15v7" />
+                      <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" />
+                    </svg>
+                    <span>Private Celebrations</span>
+                  </span>
+                </button>
+
+                <button type="button" class="carousel-card" data-slide-idx="4" data-offset="2">
+                  <img src="images/carousel-adventure.jpg" alt="Adventure Camps illuminated tent and campfire" />
+                  <span class="carousel-card-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+                    </svg>
+                    <span>Adventure Camps</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              id="about-next-btn"
+              class="carousel-nav-btn is-next"
+              aria-label="Next event category"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+
+            <div class="about-medallion" aria-hidden="true">
+              <span>About<br />Us</span>
+            </div>
+
+            <div class="carousel-dots" role="tablist" aria-label="Event showcase slides">
+              <button type="button" class="carousel-dot" data-carousel-dot="0" role="tab" aria-selected="false" aria-label="Corporate Events"></button>
+              <button type="button" class="carousel-dot" data-carousel-dot="1" role="tab" aria-selected="false" aria-label="Birthday Parties"></button>
+              <button type="button" class="carousel-dot is-active" data-carousel-dot="2" role="tab" aria-selected="true" aria-label="Weddings"></button>
+              <button type="button" class="carousel-dot" data-carousel-dot="3" role="tab" aria-selected="false" aria-label="Private Celebrations"></button>
+              <button type="button" class="carousel-dot" data-carousel-dot="4" role="tab" aria-selected="false" aria-label="Adventure Camps"></button>
+            </div>
+          </div>
+
+          <!-- Bottom 4-Column Content & Services Grid -->
+          <div class="about-info-grid">
+            <!-- Col 1: Headline & Narrative -->
+            <div class="about-col about-intro-col about-reveal">
+              <h2 id="about-heading" class="about-heading">
+                <span class="about-heading-dark">Creating</span>
+                <span class="about-heading-dark">Extraordinary</span>
+                <span class="about-heading-accent">Event Experiences</span>
+              </h2>
+              <span class="about-heading-rule" aria-hidden="true"></span>
+              <p class="about-intro-copy">
+                We are a full-service event management company passionate about
+                turning your special moments into seamless, memorable
+                experiences.
+              </p>
+            </div>
+
+            <!-- Col 2: Our Services 3x2 Tiles -->
+            <div class="about-col about-services-col about-reveal">
+              <h3 class="about-col-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+                  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                </svg>
+                <span>Our Services</span>
+              </h3>
+
+              <div class="services-mini-grid">
+                <button type="button" class="service-mini-tile" data-carousel-jump="2">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="9.5" cy="14" r="4.5" />
+                    <circle cx="14.5" cy="14" r="4.5" />
+                    <path d="m12 6 2-3 2 3" />
+                  </svg>
+                  <span>Weddings</span>
+                </button>
+
+                <button type="button" class="service-mini-tile" data-carousel-jump="1">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+                    <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+                    <path d="M2 21h20" />
+                    <path d="M7 8v3" />
+                    <path d="M12 8v3" />
+                    <path d="M17 8v3" />
+                  </svg>
+                  <span>Birthday Parties</span>
+                </button>
+
+                <button type="button" class="service-mini-tile" data-carousel-jump="0">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="13" x="3" y="7" rx="2" />
+                    <path d="M16 20V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v15" />
+                  </svg>
+                  <span>Corporate Events</span>
+                </button>
+
+                <button type="button" class="service-mini-tile" data-carousel-jump="4">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+                  </svg>
+                  <span>Adventure Camps</span>
+                </button>
+
+                <button type="button" class="service-mini-tile" data-carousel-jump="3">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 22h8" />
+                    <path d="M7 10h10" />
+                    <path d="M12 15v7" />
+                    <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" />
+                  </svg>
+                  <span>Private Celebrations</span>
+                </button>
+
+                <button type="button" class="service-mini-tile" data-enquiry="Award Ceremonies">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                  <span>Award Ceremonies</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Col 3: Quick Links -->
+            <div class="about-col about-links-col about-reveal">
+              <h3 class="about-col-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                </svg>
+                <span>Quick Links</span>
+              </h3>
+
+              <ul class="quick-links-list">
+                <li>
+                  <button type="button" class="quick-link-btn" data-nav-reset>
+                    <span>Home</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="quick-link-btn" data-scroll-services>
+                    <span>Services</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="quick-link-btn" data-select-category="0" data-scroll-top>
+                    <span>Events</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </li>
+                <li>
+                  <a href="#about" class="quick-link-btn">
+                    <span>About Us</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <button type="button" class="quick-link-btn" data-enquiry="General Event Enquiry">
+                    <span>Contact Us</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Col 4: Get in Touch -->
+            <div class="about-col about-contact-col about-reveal">
+              <h3 class="about-col-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Get in Touch</span>
+              </h3>
+
+              <div class="contact-list">
+                <a href="tel:+911234567890" class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+91 12345 67890</span>
+                </a>
+
+                <a href="mailto:info@pinnaclesevents.com" class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>info@pinnaclesevents.com</span>
+                </a>
+
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Coimbatore, Tamil Nadu</span>
+                </div>
+              </div>
+
+              <div class="social-row">
+                <button type="button" class="social-btn" data-toast="Follow @pinnaclesevents on Instagram" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                </button>
+                <button type="button" class="social-btn" data-toast="Connect with Pinnacles on Facebook" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z" />
+                  </svg>
+                </button>
+                <button type="button" class="social-btn" data-toast="Watch our event highlights on YouTube" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.19 28.6 28.6 0 0 0 2 12a28.6 28.6 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.6 28.6 0 0 0 22 12a28.6 28.6 0 0 0-.42-4.81ZM10 15.11V8.89L15.4 12 10 15.11Z" />
+                  </svg>
+                </button>
+                <button type="button" class="social-btn" data-toast="Connect with Pinnacles on LinkedIn" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Purple-Magenta Wave Accent -->
+        <svg class="about-bottom-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="aboutWaveBack" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#d29bf2" stop-opacity="0.55" />
+              <stop offset="50%" stop-color="#e381d5" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#9e0b5c" stop-opacity="0.45" />
+            </linearGradient>
+            <linearGradient id="aboutWaveFront" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ba78e8" />
+              <stop offset="55%" stop-color="#d22c91" />
+              <stop offset="100%" stop-color="#930954" />
+            </linearGradient>
+          </defs>
+          <path d="M0,42 C240,5 460,65 760,34 C1040,5 1250,48 1440,22 L1440,90 L0,90 Z" fill="url(#aboutWaveBack)" />
+          <path d="M0,56 C280,22 520,74 840,42 C1100,16 1280,58 1440,34 L1440,90 L0,90 Z" fill="url(#aboutWaveFront)" />
+        </svg>
+      </section>
+
+      <!-- Third Section: Architectural Services Showcase -->
+      <section id="services" class="services-section" aria-label="Our Services">
+        <div class="services-ambient" aria-hidden="true"></div>
+        <svg class="services-bg-waves" viewBox="0 0 1440 1600" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="svcTopRibbon" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f7ecfe" stop-opacity="0.2" />
+              <stop offset="52%" stop-color="#e3b6f6" stop-opacity="0.52" />
+              <stop offset="100%" stop-color="#d258be" stop-opacity="0.46" />
+            </linearGradient>
+            <linearGradient id="svcTopSilk" x1="1" y1="0" x2="0" y2="0.8">
+              <stop offset="0%" stop-color="#e664c9" stop-opacity="0.42" />
+              <stop offset="48%" stop-color="#deb3f5" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#fbf5ff" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="svcMidSweep" x1="0" y1="0.2" x2="1" y2="0.8">
+              <stop offset="0%" stop-color="#dfb7f7" stop-opacity="0.54" />
+              <stop offset="48%" stop-color="#f8eefe" stop-opacity="0.72" />
+              <stop offset="100%" stop-color="#e6aef2" stop-opacity="0.48" />
+            </linearGradient>
+            <linearGradient id="svcLeftArc" x1="0" y1="0" x2="0.85" y2="1">
+              <stop offset="0%" stop-color="#d7acf5" stop-opacity="0.62" />
+              <stop offset="58%" stop-color="#ead2fb" stop-opacity="0.48" />
+              <stop offset="100%" stop-color="#f9f2fe" stop-opacity="0.06" />
+            </linearGradient>
+            <linearGradient id="svcLowerOrchid" x1="1" y1="0.1" x2="0.1" y2="1">
+              <stop offset="0%" stop-color="#e89ee2" stop-opacity="0.46" />
+              <stop offset="55%" stop-color="#e5bdf7" stop-opacity="0.42" />
+              <stop offset="100%" stop-color="#f5e6fc" stop-opacity="0.1" />
+            </linearGradient>
+            <linearGradient id="svcPearlFold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.68" />
+              <stop offset="65%" stop-color="#f8edfe" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#f2dcfa" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <!-- Upper sweeping lavender-magenta silk wave -->
+          <path d="M0,120 C260,10 560,230 920,130 C1180,58 1340,12 1440,0 L1440,360 C1230,290 960,410 640,330 C340,255 150,350 0,290 Z" fill="url(#svcTopRibbon)" />
+          <path d="M860,0 C1040,125 1230,90 1440,22 L1440,420 C1240,365 1020,255 760,260 C540,264 380,150 220,0 Z" fill="url(#svcTopSilk)" />
+          <path d="M0,45 C310,165 620,35 980,155 C1210,232 1350,175 1440,130 L1440,265 C1240,320 1000,250 710,185 C420,120 190,210 0,150 Z" fill="url(#svcPearlFold)" />
+
+          <!-- Mid sweeping wave behind Corporate, Showroom & Private Celebrations -->
+          <path d="M0,470 C290,395 570,550 890,485 C1150,432 1320,510 1440,455 L1440,940 C1210,875 940,985 620,910 C350,846 150,920 0,840 Z" fill="url(#svcMidSweep)" />
+          <path d="M0,620 C280,555 590,690 920,615 C1170,558 1330,625 1440,590 L1440,780 C1230,835 980,735 670,790 C380,840 160,765 0,720 Z" fill="url(#svcPearlFold)" />
+
+          <!-- Sweeping bottom-left lilac arc behind Adventure Camps & Award Ceremonies -->
+          <path d="M0,930 C310,855 610,1010 730,1265 C805,1425 710,1545 580,1600 L0,1600 Z" fill="url(#svcLeftArc)" />
+          <path d="M0,1060 C270,1010 490,1155 560,1365 C600,1485 520,1565 440,1600 L0,1600 Z" fill="url(#svcPearlFold)" />
+
+          <!-- Lower-right orchid ribbon rising behind Private Celebrations & Value Cards -->
+          <path d="M1440,930 C1190,1015 950,940 720,1095 C520,1230 470,1435 550,1600 L1440,1600 Z" fill="url(#svcLowerOrchid)" />
+        </svg>
+
+        <div class="services-shell">
+          <!-- Section Title Bar -->
+          <header class="services-header about-reveal">
+            <div class="services-title-lockup">
+              <img
+                src="images/logo-emblem.png"
+                alt="Pinnacles Event Management logo"
+                class="services-emblem"
+              />
+              <div class="services-title-text">
+                <h2>Our Services</h2>
+                <p>Event Management</p>
+              </div>
+            </div>
+
+            <div class="services-tagline" aria-label="Events, Planning, Execution">
+              <span>EVENTS</span>
+              <i aria-hidden="true"></i>
+              <span>PLANNING</span>
+              <i aria-hidden="true"></i>
+              <span>EXECUTION</span>
+              <span class="services-tagline-line" aria-hidden="true"></span>
+            </div>
+          </header>
+
+          <!-- Asymmetric 2-Column Architectural Pavilion Grid -->
+          <div class="services-grid">
+            <!-- Left Column -->
+            <div class="services-col services-col-left">
+              <!-- 1. Weddings Pavilion -->
+              <article class="pavilion-card pavilion-weddings about-reveal" tabindex="0" data-pavilion="weddings" data-service-enquiry="Weddings">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-weddings.png"
+                    alt="Luxury wedding floral mandap pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-weddings" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-weddings" aria-hidden="true">
+                    <span class="light-beam beam-w-left"></span>
+                    <span class="light-beam beam-w-center"></span>
+                    <span class="light-beam beam-w-right"></span>
+                    <span class="light-orb orb-w-chandelier"></span>
+                    <span class="light-spill spill-w"></span>
+                  </div>
+                </div>
+                <div class="pavilion-copy">
+                  <h3>Weddings</h3>
+                  <p>
+                    Bespoke floral mandaps, chandelier stages, and heritage Tamil
+                    Nadu wedding hospitality crafted to perfection.
+                  </p>
+                </div>
+              </article>
+
+              <!-- 2. Corporate Events Pavilion -->
+              <article class="pavilion-card pavilion-corporate about-reveal" tabindex="0" data-pavilion="corporate" data-service-enquiry="Corporate Events">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-corporate.png"
+                    alt="Two-level corporate conference and executive lounge pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-corp-upper" aria-hidden="true"></div>
+                  <div class="pavilion-dark-mask mask-corp-atrium" aria-hidden="true"></div>
+                  <div class="pavilion-dark-mask mask-corp-lounge" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-corporate" aria-hidden="true">
+                    <span class="light-orb orb-corp-screen"></span>
+                    <span class="light-beam beam-corp-upper"></span>
+                    <span class="light-beam beam-corp-atrium"></span>
+                    <span class="light-orb orb-corp-lounge"></span>
+                    <span class="light-spill spill-corp"></span>
+                  </div>
+                </div>
+                <div class="pavilion-copy pavilion-copy-corp">
+                  <h3>Corporate Events</h3>
+                  <p>
+                    Executive boardrooms, keynote stages, annual galas, and
+                    seamless AV production delivered on schedule.
+                  </p>
+                </div>
+              </article>
+
+              <!-- 3. Adventure Camps Pavilion (Side-by-Side Split) -->
+              <article class="pavilion-card pavilion-adventure pavilion-split about-reveal" tabindex="0" data-pavilion="adventure" data-service-enquiry="Adventure Camps">
+                <div class="pavilion-copy">
+                  <h3>Adventure Camps</h3>
+                  <p>
+                    Curated luxury glamping, outdoor retreats, and illuminated
+                    evening campfire experiences in scenic settings.
+                  </p>
+                </div>
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-adventure.png"
+                    alt="Two-story glamping adventure camp pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-adv-upper" aria-hidden="true"></div>
+                  <div class="pavilion-dark-mask mask-adv-lower" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-adventure" aria-hidden="true">
+                    <span class="light-orb orb-adv-upper"></span>
+                    <span class="light-beam beam-adv-lower"></span>
+                    <span class="light-orb orb-adv-tent"></span>
+                    <span class="light-spill spill-adv"></span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4. Award Ceremonies Pavilion -->
+              <article class="pavilion-card pavilion-award about-reveal" tabindex="0" data-pavilion="award" data-service-enquiry="Award Ceremonies">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-award.png"
+                    alt="Award ceremonies red carpet and golden trophy stage pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-award" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-award" aria-hidden="true">
+                    <span class="light-beam beam-award-left"></span>
+                    <span class="light-beam beam-award-center"></span>
+                    <span class="light-beam beam-award-right"></span>
+                    <span class="light-orb orb-award-trophy"></span>
+                    <span class="light-spill spill-award"></span>
+                  </div>
+                </div>
+                <div class="pavilion-copy pavilion-copy-award">
+                  <h3>Award Ceremonies</h3>
+                  <p>
+                    Red-carpet stage architecture, spotlight cues, live show
+                    direction, and VIP hospitality for prestigious honours.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Right Column -->
+            <div class="services-col services-col-right">
+              <!-- 5. Birthday Parties Pavilion -->
+              <article class="pavilion-card pavilion-birthday about-reveal" tabindex="0" data-pavilion="birthday" data-service-enquiry="Birthday Parties">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-birthday.png"
+                    alt="Birthday parties glass pavilion with balloons and neon stage"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-birthday" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-birthday" aria-hidden="true">
+                    <span class="light-strip strip-birthday-soffit"></span>
+                    <span class="light-beam beam-birthday-stage"></span>
+                    <span class="light-orb orb-birthday-neon"></span>
+                    <span class="light-spill spill-birthday"></span>
+                  </div>
+                </div>
+                <div class="pavilion-copy">
+                  <h3>Birthday Parties</h3>
+                  <p>
+                    Vibrant balloon arches, custom neon backdrops, themed cake
+                    stages, and joyful celebration styling for all ages.
+                  </p>
+                </div>
+              </article>
+
+              <!-- 6. Brand Launches & Executive Lounge Pavilion -->
+              <article class="pavilion-card pavilion-showroom about-reveal" tabindex="0" data-pavilion="showroom" data-service-enquiry="Product Launches & Hospitality">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-showroom.png"
+                    alt="Luxury product launch showroom and dining lounge pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-showroom-left" aria-hidden="true"></div>
+                  <div class="pavilion-dark-mask mask-showroom-right" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-showroom" aria-hidden="true">
+                    <span class="light-strip strip-showroom-soffit"></span>
+                    <span class="light-beam beam-showroom-car"></span>
+                    <span class="light-beam beam-showroom-lounge"></span>
+                    <span class="light-orb orb-showroom-car"></span>
+                    <span class="light-orb orb-showroom-lounge"></span>
+                    <span class="light-spill spill-showroom"></span>
+                  </div>
+                </div>
+
+                <!-- Event Planning | On-Ground Execution Callout -->
+                <div class="execution-badges">
+                  <div class="exec-badge">
+                    <span class="exec-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="18" height="18" x="3" y="4" rx="2" />
+                        <path d="M16 2v4" />
+                        <path d="M8 2v4" />
+                        <path d="M3 10h18" />
+                        <path d="M8 14h.01" />
+                        <path d="M12 14h.01" />
+                        <path d="M16 14h.01" />
+                      </svg>
+                    </span>
+                    <span>Event<br />Planning</span>
+                  </div>
+                  <span class="exec-divider" aria-hidden="true"></span>
+                  <div class="exec-badge">
+                    <span class="exec-icon is-solid" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3Zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5Zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z" />
+                      </svg>
+                    </span>
+                    <span>On-Ground<br />Execution</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 7. Private Celebrations Pavilion -->
+              <article class="pavilion-card pavilion-private about-reveal" tabindex="0" data-pavilion="private" data-service-enquiry="Private Celebrations">
+                <div class="pavilion-stage">
+                  <img
+                    src="images/pavilion-private.png"
+                    alt="Private celebrations illuminated banquet dining pavilion"
+                    class="pavilion-img"
+                  />
+                  <div class="pavilion-dark-mask mask-private" aria-hidden="true"></div>
+                  <div class="pavilion-lights lights-private" aria-hidden="true">
+                    <span class="light-beam beam-private-left"></span>
+                    <span class="light-beam beam-private-center"></span>
+                    <span class="light-beam beam-private-right"></span>
+                    <span class="light-orb orb-private-chandelier"></span>
+                    <span class="light-spill spill-private"></span>
+                  </div>
+                </div>
+                <div class="pavilion-copy">
+                  <h3>Private Celebrations</h3>
+                  <p>
+                    Intimate candlelit dinners, anniversaries, and bespoke
+                    draped banquet lounges tailored for cherished gatherings.
+                  </p>
+                </div>
+              </article>
+
+              <!-- Bottom-Right 3 Value Pillar Cards -->
+              <div class="services-pillars-row about-reveal">
+                <span class="pillars-accent-bar" aria-hidden="true"></span>
+                <div class="services-pillars-grid">
+                  <button type="button" class="value-card" data-enquiry="Creative Event Design">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="8.5" r="6" />
+                      <path d="m12 6 .9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 8.1l2-.3L12 6Z" />
+                      <path d="M15.4 13.4 17 22l-5-2.8L7 22l1.6-8.6" />
+                    </svg>
+                    <span>Creative <br />Event Design</span>
+                  </button>
+
+                  <button type="button" class="value-card" data-enquiry="End-to-End Management">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                      <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+                      <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                    </svg>
+                    <span>End-to-End <br />Management</span>
+                  </button>
+
+                  <button type="button" class="value-card" data-enquiry="Trusted Event Partner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                      <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+                      <path d="m21 3 1 11h-2" />
+                      <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                      <path d="M3 4h8" />
+                    </svg>
+                    <span>Trusted <br />Event Partner</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Purple-Magenta Flowing Wave -->
+        <svg class="services-bottom-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="servicesWaveBack" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#e5c6f7" stop-opacity="0.7" />
+              <stop offset="55%" stop-color="#df7fd4" stop-opacity="0.6" />
+              <stop offset="100%" stop-color="#a81368" stop-opacity="0.55" />
+            </linearGradient>
+            <linearGradient id="servicesWaveFront" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#c384ec" />
+              <stop offset="50%" stop-color="#cc248a" />
+              <stop offset="100%" stop-color="#8b0850" />
+            </linearGradient>
+            <linearGradient id="servicesWaveFooter" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#270a3c" />
+              <stop offset="55%" stop-color="#2d093c" />
+              <stop offset="100%" stop-color="#220733" />
+            </linearGradient>
+          </defs>
+          <path d="M0,70 C240,14 480,92 780,48 C1060,8 1260,60 1440,12 L1440,120 L0,120 Z" fill="url(#servicesWaveBack)" />
+          <path d="M0,88 C290,42 530,98 860,56 C1130,22 1290,68 1440,30 L1440,120 L0,120 Z" fill="url(#servicesWaveFront)" />
+          <path d="M0,104 C330,76 620,116 960,84 C1190,64 1340,92 1440,66 L1440,120 L0,120 Z" fill="url(#servicesWaveFooter)" />
+        </svg>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer id="footer" class="site-footer" aria-label="Footer">
+      <div class="footer-glow" aria-hidden="true"></div>
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <!-- Brand & CTA Column -->
+          <div class="footer-brand-col">
+            <a href="#top" class="footer-brand-lockup" data-nav-reset>
+              <img
+                src="images/logo-emblem.png"
+                alt="Pinnacles Event Management logo"
+                class="footer-emblem"
+              />
+              <div class="footer-brand-text">
+                <strong>Pinnacles</strong>
+                <span>Event Management</span>
+              </div>
+            </a>
+
+            <p class="footer-desc">
+              New way of event experiences — crafting unforgettable weddings,
+              corporate summits, and milestone celebrations across Coimbatore
+              and Tamil Nadu.
+            </p>
+
+            <div class="footer-cta-row">
+              <button type="button" class="footer-cta-btn" data-enquiry="General Event Enquiry">
+                <span>Plan Your Event</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+              <button type="button" class="footer-top-btn" data-nav-reset aria-label="Back to top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="footer-socials" aria-label="Social Media">
+              <button type="button" class="footer-social-btn" aria-label="Instagram" data-toast="Follow @pinnaclesevents on Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="Facebook" data-toast="Visit Pinnacles Event Management on Facebook">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="YouTube" data-toast="Watch our event highlights on YouTube">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                  <path d="m10 15 5-3-5-3z" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="LinkedIn" data-toast="Connect with Pinnacles Event Management on LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Services Column -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-list">
+              <li><button type="button" class="footer-link-btn" data-enquiry="Weddings">Weddings</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Birthday Parties">Birthday Parties</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Corporate Events">Corporate Events</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Brand Launch & Executive Lounge">Brand Launches</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Adventure Camps">Adventure Camps</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Private Celebrations">Private Celebrations</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Award Ceremonies">Award Ceremonies</button></li>
+            </ul>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="footer-col footer-links-col">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-list">
+              <li><button type="button" class="footer-link-btn is-home-link" data-nav-reset>Home</button></li>
+              <li><a href="#about" class="footer-link-btn">About Us</a></li>
+              <li><button type="button" class="footer-link-btn" data-scroll-services>Services</button></li>
+              <li><button type="button" class="footer-link-btn" data-select-category="0" data-scroll-top><span class="footer-label-desktop">Event Categories</span><span class="footer-label-mobile">Events</span></button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="General Event Enquiry">Contact Us</button></li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div class="footer-col footer-contact-col">
+            <h3 class="footer-col-title">Get in Touch</h3>
+            <div class="footer-contact-list">
+              <a href="tel:+911234567890" class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>+91 12345 67890</span>
+              </a>
+
+              <a href="mailto:info@pinnaclesevents.com" class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>info@pinnaclesevents.com</span>
+              </a>
+
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Coimbatore, Tamil Nadu</span>
+              </div>
+
+              <div class="footer-pill-note">
+                Event Planning &bull; On-Ground Execution
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <p class="footer-copy">&copy; 2026 Pinnacles Event Management.<br class="footer-mobile-br" /> All Rights Reserved.</p>
+          <div class="footer-bottom-meta">
+            <span>Coimbatore &bull; Chennai &bull; Across Tamil Nadu</span>
+            <button type="button" class="footer-legal-btn" data-toast="Privacy Policy — Client enquiries remain strictly confidential.">Privacy</button>
+            <button type="button" class="footer-legal-btn" data-toast="Terms of Service — Custom proposals issued per event scope.">Terms</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Feedback Banner -->
+    <div id="toast-banner" class="toast-banner" role="status" hidden></div>
+
+      <!-- Enquiry Modal -->
+      <div id="enquiry-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-card">
+          <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+
+          <div id="modal-form-view">
+            <span id="modal-topic-badge" class="modal-badge">Event Enquiry</span>
+            <h3 id="modal-title" class="modal-title">Start Planning With Pinnacles</h3>
+            <p class="modal-sub">Coimbatore &amp; Across Tamil Nadu</p>
+
+            <form id="enquiry-form" class="modal-form">
+              <div class="field-group">
+                <label for="inq-name">Your Name</label>
+                <input id="inq-name" type="text" required placeholder="e.g. Ananya Krishnan" />
+              </div>
+
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="inq-type">Event Type</label>
+                  <select id="inq-type">
+                    <option value="Wedding">Wedding</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                    <option value="Social Event">Social Event</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label for="inq-city">City</label>
+                  <input id="inq-city" type="text" value="Coimbatore" />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="inq-contact">Phone or Email</label>
+                <input id="inq-contact" type="text" required placeholder="+91 98XXX XXXXX" />
+              </div>
+
+              <div class="field-group">
+                <label for="inq-notes">Event Vision (Optional)</label>
+                <textarea id="inq-notes" rows="2" placeholder="Guest count, preferred venue or theme..."></textarea>
+              </div>
+
+              <button type="submit" class="modal-submit">Request Proposal</button>
+            </form>
+          </div>
+
+          <div id="modal-success-view" class="modal-success" hidden>
+            <div class="success-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 id="success-heading" class="modal-title">Thank You!</h3>
+            <p id="success-copy" class="modal-sub-center">
+              Our Coimbatore event planning desk will reach out shortly with a tailored proposal.
+            </p>
+            <button type="button" id="modal-done-btn" class="modal-submit">Back to Hero</button>
+          </div>
+        </div>
+      </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
