@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Gallery — Pinnacles Event Management</title>
+    <link rel="icon" type="image/png" href="images/logo-emblem.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="gallery-page-body">
+    <!-- Top Floating Pill Navigation -->
+    <header class="navbar-wrap gallery-page-nav">
+      <nav class="navbar-pill" aria-label="Primary Navigation">
+        <a href="index.html" class="brand-lockup">
+          <img
+            src="images/logo.png"
+            alt="Pinnacles Event Management"
+            class="brand-logo-img"
+          />
+        </a>
+
+        <ul class="nav-links">
+          <li>
+            <a href="index.html" class="nav-item">
+              Home
+            </a>
+          </li>
+          <li class="nav-dropdown-wrap">
+            <button
+              type="button"
+              class="nav-item"
+              data-nav="Services"
+              data-dropdown-toggle="services-menu"
+              aria-expanded="false"
+            >
+              <span>Services</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div id="services-menu" class="nav-dropdown" hidden>
+              <a href="index.html#services" class="dropdown-link">
+                <strong>Explore All Services</strong>
+                <span>Interactive architectural pavilion showcase</span>
+              </a>
+              <button type="button" class="dropdown-link" data-enquiry="Event Planning & Concept">
+                <strong>Event Planning &amp; Concept</strong>
+                <span>Bespoke themes, timelines &amp; budgeting</span>
+              </button>
+              <button type="button" class="dropdown-link" data-enquiry="Stage Decor & Production">
+                <strong>Stage Decor &amp; Production</strong>
+                <span>Floral mandaps, lighting &amp; AV setup</span>
+              </button>
+              <button type="button" class="dropdown-link" data-enquiry="Vendor & Hospitality">
+                <strong>Vendor &amp; Hospitality</strong>
+                <span>Curated catering, artists &amp; guest care</span>
+              </button>
+              <button type="button" class="dropdown-link" data-enquiry="On-site Execution">
+                <strong>On-site Execution</strong>
+                <span>Seamless day-of command &amp; coordination</span>
+              </button>
+            </div>
+          </li>
+          <li class="nav-dropdown-wrap">
+            <button
+              type="button"
+              class="nav-item"
+              data-nav="Events"
+              data-dropdown-toggle="events-menu"
+              aria-expanded="false"
+            >
+              <span>Events</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div id="events-menu" class="nav-dropdown" hidden>
+              <button type="button" class="dropdown-link" data-filter-jump="weddings">
+                <strong>Luxury Weddings</strong>
+                <span>Destination &amp; heritage Tamil Nadu weddings</span>
+              </button>
+              <button type="button" class="dropdown-link" data-filter-jump="corporate">
+                <strong>Corporate Events</strong>
+                <span>Conferences, launches &amp; annual awards</span>
+              </button>
+              <button type="button" class="dropdown-link" data-filter-jump="social">
+                <strong>Social &amp; Birthdays</strong>
+                <span>Receptions, milestones &amp; live celebrations</span>
+              </button>
+              <button type="button" class="dropdown-link" data-filter-jump="private">
+                <strong>Private &amp; Awards</strong>
+                <span>Candlelit banquets, galas &amp; retreats</span>
+              </button>
+            </div>
+          </li>
+          <li>
+            <a href="gallery.html" class="nav-item is-active" aria-current="page">
+              Gallery
+            </a>
+          </li>
+          <li>
+            <a href="index.html#about" class="nav-item">
+              About Us
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="cta-pill"
+            data-enquiry="General Event Enquiry"
+          >
+            <span>Contact Us</span>
+            <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+
+          <a
+            href="tel:+911234567890"
+            class="mobile-phone-btn"
+            aria-label="Call Pinnacles Event Management"
+            title="Call +91 12345 67890"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="7" y2="7" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="17" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobile-drawer" class="mobile-drawer" hidden>
+        <a href="index.html" class="mobile-nav-item">Home</a>
+        <a href="index.html#services" class="mobile-nav-item">Services</a>
+        <a href="index.html#about" class="mobile-nav-item">About Us</a>
+        <a href="gallery.html" class="mobile-nav-item is-active" aria-current="page">Gallery</a>
+        <button type="button" class="mobile-nav-item mobile-drawer-cta" data-enquiry="General Event Enquiry">Contact Us &rarr;</button>
+      </div>
+    </header>
+
+    <main class="gallery-page-main">
+      <!-- Dynamic Event Gallery Showcase -->
+      <section id="gallery" class="gallery-section gallery-page-section" aria-label="Event Gallery">
+        <div class="gallery-ambient" aria-hidden="true"></div>
+        <div class="gallery-shell gallery-page-shell">
+          <!-- Breadcrumb -->
+          <nav class="gallery-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Event Gallery</span>
+          </nav>
+
+          <!-- Page Header -->
+          <header class="gallery-header">
+            <div class="gallery-title-group">
+              <span class="gallery-eyebrow">Curated Portfolio</span>
+              <h1 class="gallery-title">
+                Event <span>Gallery</span>
+              </h1>
+              <p class="gallery-subtitle">
+                Signature mandaps, keynote stages, lighting atmospheres, and live
+                celebrations crafted across Coimbatore, Chennai, Ooty &amp; Tamil Nadu.
+              </p>
+            </div>
+
+            <div class="gallery-controls-meta">
+              <span id="gallery-count-pill" class="gallery-count-pill" aria-live="polite">
+                Showing 12 of 12 moments
+              </span>
+
+              <div class="gallery-view-toggle" role="group" aria-label="Layout mode">
+                <button type="button" class="view-mode-btn is-active" data-view-mode="bento" title="Editorial Bento Layout">
+                  Bento
+                </button>
+                <button type="button" class="view-mode-btn" data-view-mode="grid" title="Uniform Grid Layout">
+                  Grid
+                </button>
+              </div>
+
+              <button type="button" id="gallery-shuffle-btn" class="gallery-shuffle-btn" title="Shuffle gallery highlights">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22" />
+                  <path d="m18 2 4 4-4 4" />
+                  <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2" />
+                  <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8" />
+                  <path d="m18 14 4 4-4 4" />
+                </svg>
+                <span>Remix</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Dynamic Search + Filter Toolbar -->
+          <div class="gallery-toolbar">
+            <div id="gallery-filters" class="gallery-filters" role="tablist" aria-label="Filter gallery by event category"></div>
+
+            <div class="gallery-search-box">
+              <svg class="gallery-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                type="search"
+                id="gallery-search"
+                class="gallery-search-input"
+                placeholder="Search city, theme, or event..."
+                aria-label="Search gallery moments"
+              />
+              <button type="button" id="gallery-search-clear" class="gallery-search-clear" aria-label="Clear search" hidden>
+                &times;
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Photo Grid (populated by script.js) -->
+          <div id="gallery-grid" class="gallery-grid" data-gallery-mode="page" aria-live="polite"></div>
+
+          <!-- Dynamic Empty Search State -->
+          <div id="gallery-empty" class="gallery-empty" hidden>
+            <h3>No matching event moments found</h3>
+            <p>Try clearing your search keyword or switching to All Moments.</p>
+            <button type="button" id="gallery-reset-btn" class="gallery-toggle-btn">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="gallery-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-frame">
+        <button type="button" id="lightbox-close-btn" class="lightbox-close" aria-label="Close gallery preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+        <div class="lightbox-media-wrap">
+          <button type="button" id="lightbox-prev-btn" class="lightbox-nav-btn is-prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+
+          <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+
+          <button type="button" id="lightbox-next-btn" class="lightbox-nav-btn is-next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-info">
+          <div class="lightbox-meta-top">
+            <span id="lightbox-category" class="lightbox-badge"></span>
+            <span id="lightbox-counter" class="lightbox-counter"></span>
+          </div>
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+          <p id="lightbox-location" class="lightbox-location"></p>
+          <p id="lightbox-desc" class="lightbox-desc"></p>
+
+          <div class="lightbox-actions">
+            <button type="button" id="lightbox-enquire-btn" class="lightbox-cta">
+              <span>Enquire Similar Setup</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+
+            <button type="button" id="lightbox-share-btn" class="lightbox-share-btn" title="Copy direct link to this moment">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+                <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+              </svg>
+              <span>Share Link</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Site Footer -->
+    <footer id="footer" class="site-footer" aria-label="Footer">
+      <div class="footer-glow" aria-hidden="true"></div>
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <!-- Brand & CTA Column -->
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-brand-lockup">
+              <img
+                src="images/logo-emblem.png"
+                alt="Pinnacles Event Management logo"
+                class="footer-emblem"
+              />
+              <div class="footer-brand-text">
+                <strong>Pinnacles</strong>
+                <span>Event Management</span>
+              </div>
+            </a>
+
+            <p class="footer-desc">
+              New way of event experiences — crafting unforgettable weddings,
+              corporate summits, and milestone celebrations across Coimbatore
+              and Tamil Nadu.
+            </p>
+
+            <div class="footer-cta-row">
+              <button type="button" class="footer-cta-btn" data-enquiry="General Event Enquiry">
+                <span>Plan Your Event</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+              <button type="button" class="footer-top-btn" data-scroll-top aria-label="Back to top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="footer-socials" aria-label="Social Media">
+              <button type="button" class="footer-social-btn" aria-label="Instagram" data-toast="Follow @pinnaclesevents on Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="Facebook" data-toast="Visit Pinnacles Event Management on Facebook">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="YouTube" data-toast="Watch our event highlights on YouTube">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                  <path d="m10 15 5-3-5-3z" />
+                </svg>
+              </button>
+              <button type="button" class="footer-social-btn" aria-label="LinkedIn" data-toast="Connect with Pinnacles Event Management on LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Services Column -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">Our Services</h3>
+            <ul class="footer-list">
+              <li><button type="button" class="footer-link-btn" data-enquiry="Weddings">Weddings</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Birthday Parties">Birthday Parties</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Corporate Events">Corporate Events</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Brand Launch & Executive Lounge">Brand Launches</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Adventure Camps">Adventure Camps</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Private Celebrations">Private Celebrations</button></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="Award Ceremonies">Award Ceremonies</button></li>
+            </ul>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="footer-col footer-links-col">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-list">
+              <li><a href="index.html" class="footer-link-btn">Home</a></li>
+              <li><a href="index.html#about" class="footer-link-btn">About Us</a></li>
+              <li><a href="index.html#services" class="footer-link-btn">Services</a></li>
+              <li><a href="gallery.html" class="footer-link-btn is-home-link">Gallery</a></li>
+              <li><a href="index.html#top" class="footer-link-btn"><span class="footer-label-desktop">Event Categories</span><span class="footer-label-mobile">Events</span></a></li>
+              <li><button type="button" class="footer-link-btn" data-enquiry="General Event Enquiry">Contact Us</button></li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div class="footer-col footer-contact-col">
+            <h3 class="footer-col-title">Get in Touch</h3>
+            <div class="footer-contact-list">
+              <a href="tel:+911234567890" class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>+91 12345 67890</span>
+              </a>
+
+              <a href="mailto:info@pinnaclesevents.com" class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>info@pinnaclesevents.com</span>
+              </a>
+
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Coimbatore, Tamil Nadu</span>
+              </div>
+
+              <div class="footer-pill-note">
+                Event Planning &bull; On-Ground Execution
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <p class="footer-copy">&copy; 2026 Pinnacles Event Management.<br class="footer-mobile-br" /> All Rights Reserved.</p>
+          <div class="footer-bottom-meta">
+            <span>Coimbatore &bull; Chennai &bull; Across Tamil Nadu</span>
+            <button type="button" class="footer-legal-btn" data-toast="Privacy Policy — Client enquiries remain strictly confidential.">Privacy</button>
+            <button type="button" class="footer-legal-btn" data-toast="Terms of Service — Custom proposals issued per event scope.">Terms</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Feedback Banner -->
+    <div id="toast-banner" class="toast-banner" role="status" hidden></div>
+
+    <!-- Enquiry Modal -->
+    <div id="enquiry-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-card">
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+        <div id="modal-form-view">
+          <span id="modal-topic-badge" class="modal-badge">Event Enquiry</span>
+          <h3 id="modal-title" class="modal-title">Start Planning With Pinnacles</h3>
+          <p class="modal-sub">Coimbatore &amp; Across Tamil Nadu</p>
+
+          <form id="enquiry-form" class="modal-form">
+            <div class="field-group">
+              <label for="inq-name">Your Name</label>
+              <input id="inq-name" type="text" required placeholder="e.g. Ananya Krishnan" />
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="inq-type">Event Type</label>
+                <select id="inq-type">
+                  <option value="Wedding">Wedding</option>
+                  <option value="Corporate Event">Corporate Event</option>
+                  <option value="Social Event">Social Event</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="inq-city">City</label>
+                <input id="inq-city" type="text" value="Coimbatore" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="inq-contact">Phone or Email</label>
+              <input id="inq-contact" type="text" required placeholder="+91 98XXX XXXXX" />
+            </div>
+
+            <div class="field-group">
+              <label for="inq-notes">Event Vision (Optional)</label>
+              <textarea id="inq-notes" rows="2" placeholder="Guest count, preferred venue or theme..."></textarea>
+            </div>
+
+            <button type="submit" class="modal-submit">Request Proposal</button>
+          </form>
+        </div>
+
+        <div id="modal-success-view" class="modal-success" hidden>
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <h3 id="success-heading" class="modal-title">Thank You!</h3>
+          <p id="success-copy" class="modal-sub-center">
+            Our Coimbatore event planning desk will reach out shortly with a tailored proposal.
+          </p>
+          <button type="button" id="modal-done-btn" class="modal-submit">Back to Gallery</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
